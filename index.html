@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVALUACION</title>
+
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-dark">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-10">
+                <div class="card shadow">
+                    <div class="card-header">
+                        <h4 class="card-title bg-danger text-center text-white">RESULTADOS DE LOS ESTUDIANTES</h4>
+                    </div>
+                    <!---->
+                    <div class="card-body">
+                        <ul class="list-group list-group-numbered">
+                            <li class="list-group-item bg-success">Total Aprobados: 
+                                <p id="aprobados">0</p>
+                            </li>
+                            <li class="list-group-item bg-warning">Total Supletorio:
+                                <p id="supletorio">0</p>
+                            </li>
+                            <li class="list-group-item bg-danger">Total Reprobados:
+                                <p id="reprobados">0</p>
+                            </li>
+                            <li class="list-group-item bg-primary">Promedio Del Curso:
+                                <p id="promedio">0</p>
+                            </li>
+                            <li class="list-group-item">Estado Del Curso:
+                                <p id="estado">---</p>
+                            </li>
+                        </ul>
+                        <br>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="./public/js/script.js"></script>
+</body>
+
+</html>
